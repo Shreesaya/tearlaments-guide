@@ -1,43 +1,43 @@
 {
   "docusaurus-plugin-content-docs": {
     "default": {
-      "path": "/",
+      "path": "/tearlaments-guide/",
       "versions": [
         {
           "name": "current",
           "label": "Next",
           "isLast": true,
-          "path": "/",
+          "path": "/tearlaments-guide/",
           "mainDocId": "index",
           "docs": [
             {
               "id": "index",
-              "path": "/",
+              "path": "/tearlaments-guide/",
               "sidebar": "tutorialSidebar"
             },
             {
               "id": "the-bystials-and-bystial-like-cards",
-              "path": "/the-bystials-and-bystial-like-cards",
+              "path": "/tearlaments-guide/the-bystials-and-bystial-like-cards",
               "sidebar": "tutorialSidebar"
             },
             {
               "id": "the-ishizu-cards",
-              "path": "/the-ishizu-cards",
+              "path": "/tearlaments-guide/the-ishizu-cards",
               "sidebar": "tutorialSidebar"
             },
             {
               "id": "the-non-ishizu-tearlaments-staples",
-              "path": "/the-non-ishizu-tearlaments-staples",
+              "path": "/tearlaments-guide/the-non-ishizu-tearlaments-staples",
               "sidebar": "tutorialSidebar"
             },
             {
               "id": "the-tearlaments-cards",
-              "path": "/the-tearlaments-cards",
+              "path": "/tearlaments-guide/the-tearlaments-cards",
               "sidebar": "tutorialSidebar"
             },
             {
               "id": "what-are-tearlaments-and-ishizus-and-why-play-this-format",
-              "path": "/what-are-tearlaments-and-ishizus-and-why-play-this-format",
+              "path": "/tearlaments-guide/what-are-tearlaments-and-ishizus-and-why-play-this-format",
               "sidebar": "tutorialSidebar"
             }
           ],
@@ -45,7 +45,7 @@
           "sidebars": {
             "tutorialSidebar": {
               "link": {
-                "path": "/",
+                "path": "/tearlaments-guide/",
                 "label": "index"
               }
             }

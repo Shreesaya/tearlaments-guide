@@ -1,89 +1,46 @@
 {
-  "/__docusaurus/debug-5ff": {
-    "__comp": "__comp---theme-debug-config-23-a-2ff",
+  "/tearlaments-guide/markdown-page-9c8": {
+    "__comp": "1f391b9e",
     "__context": {
-      "plugin": "plugin---docusaurus-debugb-38-ad3"
-    }
-  },
-  "/__docusaurus/debug/config-5ba": {
-    "__comp": "__comp---theme-debug-config-23-a-2ff",
-    "__context": {
-      "plugin": "plugin---docusaurus-debugb-38-ad3"
-    }
-  },
-  "/__docusaurus/debug/content-a2b": {
-    "__comp": "__comp---theme-debug-contentba-8-ce7",
-    "__context": {
-      "plugin": "plugin---docusaurus-debugb-38-ad3"
+      "plugin": "a7456010"
     },
-    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+    "content": "4c678320"
   },
-  "/__docusaurus/debug/globalData-c3c": {
-    "__comp": "__comp---theme-debug-global-dataede-0fa",
+  "/tearlaments-guide/-408": {
+    "__comp": "5e95c892",
     "__context": {
-      "plugin": "plugin---docusaurus-debugb-38-ad3"
+      "plugin": "aba21aa0"
     }
   },
-  "/__docusaurus/debug/metadata-156": {
-    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
-    "__context": {
-      "plugin": "plugin---docusaurus-debugb-38-ad3"
-    }
+  "/tearlaments-guide/-8f3": {
+    "__comp": "a7bd4aaa",
+    "__props": "0dc4da40"
   },
-  "/__docusaurus/debug/registry-88c": {
-    "__comp": "__comp---theme-debug-registry-679-501",
-    "__context": {
-      "plugin": "plugin---docusaurus-debugb-38-ad3"
-    }
+  "/tearlaments-guide/-228": {
+    "__comp": "a94703ab"
   },
-  "/__docusaurus/debug/routes-000": {
-    "__comp": "__comp---theme-debug-routes-946-699",
-    "__context": {
-      "plugin": "plugin---docusaurus-debugb-38-ad3"
-    }
+  "/tearlaments-guide/the-bystials-and-bystial-like-cards-140": {
+    "__comp": "17896441",
+    "content": "10c52bde"
   },
-  "/markdown-page-53a": {
-    "__comp": "__comp---theme-mdx-page-1-f-3-b90",
-    "__context": {
-      "plugin": "plugin---markdown-pagea-74-7b5"
-    },
-    "content": "content---markdown-page-4-c-6-c89"
+  "/tearlaments-guide/the-ishizu-cards-db6": {
+    "__comp": "17896441",
+    "content": "476efa9d"
   },
-  "/-785": {
-    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
-    "__context": {
-      "plugin": "plugin---aba-d70"
-    }
+  "/tearlaments-guide/the-non-ishizu-tearlaments-staples-c2a": {
+    "__comp": "17896441",
+    "content": "4a42e8c1"
   },
-  "/-b8a": {
-    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
-    "__props": "__props---22-d-307"
+  "/tearlaments-guide/the-tearlaments-cards-f0b": {
+    "__comp": "17896441",
+    "content": "fbbaafa3"
   },
-  "/-a9a": {
-    "__comp": "__comp---theme-doc-roota-94-67a"
+  "/tearlaments-guide/what-are-tearlaments-and-ishizus-and-why-play-this-format-c31": {
+    "__comp": "17896441",
+    "content": "995ffaed"
   },
-  "/the-bystials-and-bystial-like-cards-391": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---the-bystials-and-bystial-like-cards-10-c-b80"
-  },
-  "/the-ishizu-cards-12c": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---the-ishizu-cards-476-954"
-  },
-  "/the-non-ishizu-tearlaments-staples-6ed": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---the-non-ishizu-tearlaments-staples-4-a-4-dcb"
-  },
-  "/the-tearlaments-cards-e55": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---the-tearlaments-cardsfbb-495"
-  },
-  "/what-are-tearlaments-and-ishizus-and-why-play-this-format-30f": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---what-are-tearlaments-and-ishizus-and-why-play-this-format-995-e1b"
-  },
-  "/-efb": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---c-37-d02"
+  "/tearlaments-guide/-cdc": {
+    "__comp": "17896441",
+    "content": "c377a04b"
   }
 }
